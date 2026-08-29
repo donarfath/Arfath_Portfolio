@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arfath E | Portfolio</title>
+    <!-- Google Fonts - Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- 1. Sticky Navigation Bar -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">A<span>E</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#certificates" class="nav-link">Certificates</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+
+        <!-- 2. Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="greeting">Hi, I'm</span>
+                    <h1 class="hero-title">Arfath </h1>
+                    <h2 class="hero-subtitle">Frontend Web Developer & AI/ML Student</h2>
+                    <p class="hero-description">
+                        Passionate Computer Science student dedicated to building clean, responsive web interfaces and exploring artificial intelligence solutions. Looking for internship opportunities to grow and contribute.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="resume/Arfath_E_Resume.pdf" class="btn btn-primary" download>
+                            <i class="fa-solid fa-download"></i> Download Resume
+                        </a>
+                        <a href="https://github.com/donarfath" target="_blank" class="btn btn-secondary">
+                            <i class="fa-brands fa-github"></i> GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/arfath0311/" target="_blank" class="btn btn-secondary">
+                            <i class="fa-brands fa-linkedin"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img src="assets/images/profile.jpg" alt="Arfath E Profile Photo" class="hero-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>About Me</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="about-card">
+                    <p>
+                        I am a dedicated third-year Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at the Global Institute of Engineering and Technology. My core interest lies in bridging design and engineering by writing clean, modern code to build responsive web applications.
+                    </p>
+                    <p>
+                        Beyond frontend development, I enjoy solving problems using Python, strengthening my logical reasoning, and exploring software security fundamentals. I am actively looking for internship opportunities to gain real-world industrial exposure and collaborate on meaningful projects.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>My Skills</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="skills-grid">
+                    <!-- Frontend Skills -->
+                    <div class="skill-card">
+                        <h3>Frontend</h3>
+                        <div class="skill-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                    <!-- Programming Skills -->
+                    <div class="skill-card">
+                        <h3>Programming</h3>
+                        <div class="skill-tags">
+                            <span>Python</span>
+                            <span>SQL</span>
+                        </div>
+                    </div>
+                    <!-- AI / ML -->
+                    <div class="skill-card">
+                        <h3>AI / ML</h3>
+                        <div class="skill-tags">
+                            <span>NumPy</span>
+                            <span>Pandas</span>
+                            <span>Scikit-learn</span>
+                            <span>Machine Learning</span>
+                        </div>
+                    </div>
+                    <!-- Tools -->
+                    <div class="skill-card">
+                        <h3>Tools</h3>
+                        <div class="skill-tags">
+                            <span>Git</span>
+                            <span>GitHub</span>
+                            <span>VS Code</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="currently-learning">
+                    <p><strong>Currently Learning:</strong> React • FastAPI • Generative AI • RAG</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured Projects</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1: Student Management System Pro -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/student-management-system.png" alt="Student Management System Pro">
+                        </div>
+                        <div class="project-info">
+                            <h3>Student Management System Pro</h3>
+                            <p>A Python-based Student Management System featuring login authentication, student records management, attendance tracking, GPA calculation, search, update, and delete functionality.</p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="https://github.com/donarfath/Student-Management-System-Pro" class="btn-sm btn-secondary" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2: Password Security Toolkit -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/password-security-toolkit.png" alt="Password Security Toolkit">
+                        </div>
+                        <div class="project-info">
+                            <h3>Password Security Toolkit</h3>
+                            <p>A security-focused Python application that generates strong passwords, evaluates password strength, checks password safety, and promotes cybersecurity best practices.</p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="https://github.com/donarfath/Password-Security-Toolkit" class="btn-sm btn-secondary" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 3: RAG-Based-AI-Assistant -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/portfolio-website.png" alt="RAG-Based-AI-Assistant">
+                        </div>
+                        <div class="project-info">
+                            <h3>RAG-Based-AI-Assistant</h3>
+                            <p>An intelligent AI assistant that retrieves context from custom knowledge sources and answers user queries with grounded, relevant responses using retrieval-augmented generation.</p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>RAG</span>
+                                <span>LLM</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="https://github.com/donarfath/RAG-Based-AI-Assistant" class="btn-sm btn-secondary" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+        </section>
+
+        <!-- 6. Education Section -->
+        <section id="education" class="section skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Education</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="education-card">
+                    <div class="edu-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div class="edu-details">
+                        <h3>B.E Computer Science and Engineering (AI & ML)</h3>
+                        <h4>Global Institute of Engineering and Technology</h4>
+                        <p class="university">Affiliated to Anna University</p>
+                        <span class="edu-duration"><i class="fa-regular fa-calendar"></i> 2024–2028</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Certificates Section -->
+        <section id="certificates" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Certificates</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="certificates-grid">
+                    <a href="https://www.coursera.org/account/accomplishments/verify/SG2YLM6B75IO?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course" target="_blank" class="cert-card">
+                        <i class="fa-solid fa-award"></i>
+                        <h3>Foundations of AI and Machine Learning</h3>
+                        <p>Coursera</p>
+                    </a>
+                    <a href="https://ibb.co/LDyJ0q6g" target="_blank" class="cert-card">
+                        <i class="fa-solid fa-award"></i>
+                        <h3>Python for Beginners</h3>
+                        <p>Skill Development Program</p>
+                    </a>
+                    <a href="https://ibb.co/Fktb4PhQ" target="_blank" class="cert-card">
+                        <i class="fa-solid fa-award"></i>
+                        <h3>TCS iON Career Edge – Young Professional</h3>
+                        <p>Corporate Readiness Certification</p>
+                    </a>
+                    <a href="https://ibb.co/TBx7GHbt" target="_blank" class="cert-card">
+                        <i class="fa-solid fa-award"></i>
+                        <h3>Naan Mudhalvan Digital Skills Program</h3>
+                        <p>Government Initiative Technical Course</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Contact Section -->
+        <section id="contact" class="section skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Get In Touch</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="contact-grid">
+                    <a href="mailto:arfatheliyas2006@gmail.com" class="contact-card">
+                        <i class="fa-solid fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p>arfatheliyas2006@gmail.com</p>
+                    </a>
+                    <a href="https://github.com/donarfath" target="_blank" class="contact-card">
+                        <i class="fa-brands fa-github"></i>
+                        <h3>GitHub</h3>
+                        <p>github.com/donarfath</p>
+                    </a>
+                    <a href="https://www.linkedin.com/in/arfath0311/" target="_blank" class="contact-card">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <h3>LinkedIn</h3>
+                        <p>linkedin.com/in/arfath0311</p>
+                    </a>
+                    <div class="contact-card">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <h3>Location</h3>
+                        <p>Tamil Nadu, India</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 9. Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Arfath E. All rights reserved.</p>
+            <p>Designed & Developed by Arfath E</p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
